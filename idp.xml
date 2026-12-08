@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<md:EntitiesDescriptor xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:eduidmd="http://eduid.cz/schema/metadata/1.0" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:mdattr="urn:oasis:names:tc:SAML:metadata:attribute" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" xmlns:remd="http://refeds.org/metadata" xmlns:req-attr="urn:oasis:names:tc:SAML:protocol:ext:req-attr" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="eduid_idp" Name="https://eduid.cz/metadata" validUntil="2027-01-02T23:53:01Z" xsi:schemaLocation="urn:oasis:names:tc:SAML:2.0:metadata saml-schema-metadata-2.0.xsd urn:mace:shibboleth:metadata:1.0 shibboleth-metadata-1.0.xsd http://www.w3.org/2000/09/xmldsig# xmldsig-core-schema.xsd">
+<md:EntitiesDescriptor xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:eduidmd="http://eduid.cz/schema/metadata/1.0" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:mdattr="urn:oasis:names:tc:SAML:metadata:attribute" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" xmlns:remd="http://refeds.org/metadata" xmlns:req-attr="urn:oasis:names:tc:SAML:protocol:ext:req-attr" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="eduid_idp" Name="https://eduid.cz/metadata" validUntil="2027-01-03T23:53:01Z" xsi:schemaLocation="urn:oasis:names:tc:SAML:2.0:metadata saml-schema-metadata-2.0.xsd urn:mace:shibboleth:metadata:1.0 shibboleth-metadata-1.0.xsd http://www.w3.org/2000/09/xmldsig# xmldsig-core-schema.xsd">
   <ds:Signature>
     <ds:SignedInfo>
       <ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
@@ -10,15 +10,15 @@
         <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
         </ds:Transforms>
       <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-      <ds:DigestValue>owIsKVwr7salqKsXFhP4kIKMsn/94woLRS5IvJsag6k=</ds:DigestValue>
+      <ds:DigestValue>4zZsKSiKLsanCx/fR1PC2GB4gRdu98zdGcyv5xK5UsU=</ds:DigestValue>
       </ds:Reference>
     </ds:SignedInfo>
   <ds:SignatureValue>
-596+vigUWTvREBvH46UCuwRxUo+UNRidBiZ1PJ8vgT+q+WUBdfpPIThL2+xCLg7/1b1gZ62M0xxX
-CDOqg69c9hxUNgPw1DA3dzHQlcJQ//4pp1zvHwqOAoxD86TLG26C4jUrrLkjiF/qlZAi1I/Wlh17
-s6rgx488xvnwmHMvUmcFpc5D+VspZJBHw3CvYYPTMB+yknfcRaYTRwHV/kTA7RBbWWlj/zd00pYA
-krIeac8eq5XLpsdjir4NrBL8M79bUABiMTMicxY+MHrUEerlFbleNReVgxZoSJoCXW1K3jKMzClg
-E4qX4wX3gzKXZY4Ex2HPSoq3E72cmJxh25cPHQ==
++TeyTJF0ShLgIgKEbthpctKTMdIZsnWf8KHP3L+6GB+NAyeRPc4ZFullfP33kRnBTmsnX6SMtMCL
+7oqC3s6Z/cz0T+L4u9F3sfRHwCLw1o4t9xR8FRmILX/MPUxHFGpfGK1+tR3EmQFNo9IA2K/TsQZJ
+PgwUw1Zl3cTrh/f+vQBPBs2guXsNE/qQ/Np0B9r0NSW3U8eQ6HnaUdmXb7KGvaih7ZPf3AIwrHLi
+BwhsucnoXCh0AK8KaCCo5qbtYVLLcDRqO9ihhqx5kMyUyoy6VrZpjq5pHCWy+5U7BolKTCAeOY/Y
+y6S4tD3t/y0ODTcEcFcmQvAGYnuQBksWcoTyqg==
 </ds:SignatureValue>
   <ds:KeyInfo>
       <ds:KeyValue>
@@ -11520,70 +11520,6 @@ yMzare/MvieEWcoF72/DBneOiu9YOsd163FCZbyBEIFdFeEnJ4abiON4UA==</ds:X509Certificate
     <md:OrganizationDisplayName xml:lang="cs">Městská knihovna Klimkovice</md:OrganizationDisplayName>
     <md:OrganizationURL xml:lang="en">https://knihovna.mesto-klimkovice.cz/</md:OrganizationURL>
     <md:OrganizationURL xml:lang="cs">https://knihovna.mesto-klimkovice.cz/</md:OrganizationURL>
-    </md:Organization>
-  <md:ContactPerson contactType="technical">
-      <md:GivenName>Petr</md:GivenName>
-    <md:SurName>Žabička</md:SurName>
-    <md:EmailAddress>mailto:zabak@mzk.cz</md:EmailAddress>
-    </md:ContactPerson>
-  </md:EntityDescriptor>
-<md:EntityDescriptor entityID="https://knihovna.mesto-milovice.cz/idp/shibboleth">
-    <md:Extensions>
-      <mdattr:EntityAttributes>
-        <saml:Attribute Name="http://macedir.org/entity-category-support" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri">
-          <saml:AttributeValue xsi:type="xs:string">http://www.geant.net/uri/dataprotection-code-of-conduct/v1</saml:AttributeValue>
-        <saml:AttributeValue xsi:type="xs:string">http://refeds.org/category/research-and-scholarship</saml:AttributeValue>
-        </saml:Attribute>
-      <saml:Attribute Name="http://macedir.org/entity-category" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri">
-          <saml:AttributeValue>http://eduid.cz/uri/idp-group/library</saml:AttributeValue>
-        </saml:Attribute>
-      </mdattr:EntityAttributes>
-    <eduidmd:RepublishRequest>
-        <eduidmd:RepublishTarget>http://edugain.org/</eduidmd:RepublishTarget>
-      </eduidmd:RepublishRequest>
-    </md:Extensions>
-  <md:IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
-      <md:Extensions>
-        <shibmd:Scope regexp="false">knihovna.mesto-milovice.cz</shibmd:Scope>
-      <mdui:UIInfo>
-          <mdui:DisplayName xml:lang="en">Municipal Library Milovice</mdui:DisplayName>
-        <mdui:DisplayName xml:lang="cs">Městská knihovna Milovice</mdui:DisplayName>
-        <mdui:Description xml:lang="en">Identity Provider for employees and readers of the Municipal Library Milovice</mdui:Description>
-        <mdui:Description xml:lang="cs">Identity Provider pro zaměstnance a čtenáře Městské knihovny Milovice</mdui:Description>
-        <mdui:InformationURL xml:lang="en">https://knihovna.mesto-milovice.cz/</mdui:InformationURL>
-        <mdui:InformationURL xml:lang="cs">https://knihovna.mesto-milovice.cz/</mdui:InformationURL>
-        <mdui:Logo height="40" width="140">https://mkmilovice.knihovny.cz/logo.png</mdui:Logo>
-        </mdui:UIInfo>
-      </md:Extensions>
-    <md:KeyDescriptor use="signing">
-        <ds:KeyInfo>
-          <ds:X509Data>
-            <ds:X509Certificate>MIIEAzCCAuugAwIBAgIUGI2cQjCJPR85GDDDOzQCuzu1djUwDQYJKoZIhvcNAQELBQAwgZAxCzAJBgNVBAYTAkNaMRcwFQYDVQQIDA5DemVjaCBSZXB1YmxpYzENMAsGA1UEBwwEQnJubzEZMBcGA1UECgwQTW9yYXZpYW4gTGlicmFyeTEfMB0GA1UEAwwWbWttaWxvdmljZS5rbmlob3ZueS5jejEdMBsGCSqGSIb3DQEJARYOY3BrLWlkcEBtemsuY3owHhcNMjIwMTE3MTMzMzA0WhcNMzIwMTE4MTMzMzA0WjCBkDELMAkGA1UEBhMCQ1oxFzAVBgNVBAgMDkN6ZWNoIFJlcHVibGljMQ0wCwYDVQQHDARCcm5vMRkwFwYDVQQKDBBNb3JhdmlhbiBMaWJyYXJ5MR8wHQYDVQQDDBZta21pbG92aWNlLmtuaWhvdm55LmN6MR0wGwYJKoZIhvcNAQkBFg5jcGstaWRwQG16ay5jejCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAO4ttlfF9BLfAEasv1An/ARk+SZ0L/DWCTegj+BJN5RaqO/1NTb3OQaX4YdQkmO9mGl3xg94DEHdsOxHGwO6+kTMEZ3rztv3GtI9quxII+Lsmx3sWWEno+swcJaek/A2cM7X9L6Puwg6awnhW89pIDT9kzK1hXFbYIpHcGErp4UGKEN0uzPgRA8hNt775ph3M0JVBs5BdUAmuHyULSEbw35yNtmFt49N9XdjJFJfN5pR0gc7h+Hq4K2z8jRkTmxhtUEkeitK5RF6uPcLC6xDJomyLTK9oPN3AnH5Ccm7OInZzKt92uBinNBSs9YDWziLCGub5T/pduJmDSFytdWAcVMCAwEAAaNTMFEwHQYDVR0OBBYEFNvHZhuILHp/ZXdxtMap0+X7/fjGMB8GA1UdIwQYMBaAFNvHZhuILHp/ZXdxtMap0+X7/fjGMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBADyqFORQUBi5sFE6Hy1PAz25RMhWBwY0Dzt/rjUXt47WMpYUKFlZeLgu3UFO9uy/4tEejRzqbvqHz+65sWDtYKkVsnXpV3Jw0zJP9LbC+90vyRKBrS9Ia1maqg2gWIIprabTkytPgSMtAphzoJKu34mqTeOpRwOF9gDp9CcbZrd4d7CHUoGNMzU0cGC/r1OOa5xIU88zfrgdIWLuGYxDIq3pFJxBVsl1qFya850/WG8m8U/tLWlfpBVUcc8xzSPiYybwqxVvHK8LIATgWDKNFjjblIY+Spbp5xCvgmWESc7hTfOtAGDmY2cD9WhKnHKuyp3goGgxhWUwAmvGlpid7VE=</ds:X509Certificate>
-          </ds:X509Data>
-        </ds:KeyInfo>
-      </md:KeyDescriptor>
-    <md:KeyDescriptor use="encryption">
-        <ds:KeyInfo>
-          <ds:X509Data>
-            <ds:X509Certificate>MIIEAzCCAuugAwIBAgIUGI2cQjCJPR85GDDDOzQCuzu1djUwDQYJKoZIhvcNAQELBQAwgZAxCzAJBgNVBAYTAkNaMRcwFQYDVQQIDA5DemVjaCBSZXB1YmxpYzENMAsGA1UEBwwEQnJubzEZMBcGA1UECgwQTW9yYXZpYW4gTGlicmFyeTEfMB0GA1UEAwwWbWttaWxvdmljZS5rbmlob3ZueS5jejEdMBsGCSqGSIb3DQEJARYOY3BrLWlkcEBtemsuY3owHhcNMjIwMTE3MTMzMzA0WhcNMzIwMTE4MTMzMzA0WjCBkDELMAkGA1UEBhMCQ1oxFzAVBgNVBAgMDkN6ZWNoIFJlcHVibGljMQ0wCwYDVQQHDARCcm5vMRkwFwYDVQQKDBBNb3JhdmlhbiBMaWJyYXJ5MR8wHQYDVQQDDBZta21pbG92aWNlLmtuaWhvdm55LmN6MR0wGwYJKoZIhvcNAQkBFg5jcGstaWRwQG16ay5jejCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAO4ttlfF9BLfAEasv1An/ARk+SZ0L/DWCTegj+BJN5RaqO/1NTb3OQaX4YdQkmO9mGl3xg94DEHdsOxHGwO6+kTMEZ3rztv3GtI9quxII+Lsmx3sWWEno+swcJaek/A2cM7X9L6Puwg6awnhW89pIDT9kzK1hXFbYIpHcGErp4UGKEN0uzPgRA8hNt775ph3M0JVBs5BdUAmuHyULSEbw35yNtmFt49N9XdjJFJfN5pR0gc7h+Hq4K2z8jRkTmxhtUEkeitK5RF6uPcLC6xDJomyLTK9oPN3AnH5Ccm7OInZzKt92uBinNBSs9YDWziLCGub5T/pduJmDSFytdWAcVMCAwEAAaNTMFEwHQYDVR0OBBYEFNvHZhuILHp/ZXdxtMap0+X7/fjGMB8GA1UdIwQYMBaAFNvHZhuILHp/ZXdxtMap0+X7/fjGMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBADyqFORQUBi5sFE6Hy1PAz25RMhWBwY0Dzt/rjUXt47WMpYUKFlZeLgu3UFO9uy/4tEejRzqbvqHz+65sWDtYKkVsnXpV3Jw0zJP9LbC+90vyRKBrS9Ia1maqg2gWIIprabTkytPgSMtAphzoJKu34mqTeOpRwOF9gDp9CcbZrd4d7CHUoGNMzU0cGC/r1OOa5xIU88zfrgdIWLuGYxDIq3pFJxBVsl1qFya850/WG8m8U/tLWlfpBVUcc8xzSPiYybwqxVvHK8LIATgWDKNFjjblIY+Spbp5xCvgmWESc7hTfOtAGDmY2cD9WhKnHKuyp3goGgxhWUwAmvGlpid7VE=</ds:X509Certificate>
-          </ds:X509Data>
-        </ds:KeyInfo>
-      </md:KeyDescriptor>
-    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://mkmilovice.knihovny.cz/saml2/idp/SingleLogoutService.php" />
-    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://mkmilovice.knihovny.cz/saml2/idp/SingleLogoutService.php" />
-    <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</md:NameIDFormat>
-    <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat>
-    <md:NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:unspecified</md:NameIDFormat>
-    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://mkmilovice.knihovny.cz/saml2/idp/SSOService.php" />
-    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://mkmilovice.knihovny.cz/saml2/idp/SSOService.php" />
-    </md:IDPSSODescriptor>
-  <md:Organization>
-      <md:OrganizationName xml:lang="en">Municipal Library Milovice</md:OrganizationName>
-    <md:OrganizationName xml:lang="cs">Městská knihovna Milovice</md:OrganizationName>
-    <md:OrganizationDisplayName xml:lang="en">Municipal Library Milovice</md:OrganizationDisplayName>
-    <md:OrganizationDisplayName xml:lang="cs">Městská knihovna Milovice</md:OrganizationDisplayName>
-    <md:OrganizationURL xml:lang="en">https://knihovna.mesto-milovice.cz/</md:OrganizationURL>
-    <md:OrganizationURL xml:lang="cs">https://knihovna.mesto-milovice.cz/</md:OrganizationURL>
     </md:Organization>
   <md:ContactPerson contactType="technical">
       <md:GivenName>Petr</md:GivenName>

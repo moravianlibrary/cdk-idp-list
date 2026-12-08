@@ -111,6 +111,7 @@ https://knihovnaberoun.cz/idp/shibboleth
 https://katalog.npmk.cz/auth/saml2-idp 
 https://kpwin.knih-cheb.cz/auth/saml2-idp 
 https://kmol.cz/idp/shibboleth 
+https://milevsko-eduid.koha-system.cz/saml2/idp/metadata.php 
 https://ldh.idu.cz/auth/saml2-idp 
 https://idp.ntm.cz/idp/shibboleth 
 https://knihovnatr.cz/idp/shibboleth 
@@ -125,7 +126,6 @@ https://katalog.mekvalmez.cz/auth/saml2-idp
 https://eduid.vsers.cz/idp/shibboleth 
 https://knihovnajaromer.cz/idp/shibboleth
 https://slavoj.cz/idp/shibboleth
-https://knihovna.mesto-milovice.cz/idp/shibboleth
 https://dolni-bousov.cz/idp/shibboleth
 https://knihjh.cz/idp/shibboleth
 https://katalog.vcm.cz/auth/saml2-idp
