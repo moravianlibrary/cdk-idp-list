@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<md:EntitiesDescriptor xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:eduidmd="http://eduid.cz/schema/metadata/1.0" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:mdattr="urn:oasis:names:tc:SAML:metadata:attribute" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" xmlns:remd="http://refeds.org/metadata" xmlns:req-attr="urn:oasis:names:tc:SAML:protocol:ext:req-attr" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="eduid_idp" Name="https://eduid.cz/metadata" validUntil="2027-01-14T23:53:01Z" xsi:schemaLocation="urn:oasis:names:tc:SAML:2.0:metadata saml-schema-metadata-2.0.xsd urn:mace:shibboleth:metadata:1.0 shibboleth-metadata-1.0.xsd http://www.w3.org/2000/09/xmldsig# xmldsig-core-schema.xsd">
+<md:EntitiesDescriptor xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:eduidmd="http://eduid.cz/schema/metadata/1.0" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:mdattr="urn:oasis:names:tc:SAML:metadata:attribute" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" xmlns:remd="http://refeds.org/metadata" xmlns:req-attr="urn:oasis:names:tc:SAML:protocol:ext:req-attr" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="eduid_idp" Name="https://eduid.cz/metadata" validUntil="2027-01-15T23:53:01Z" xsi:schemaLocation="urn:oasis:names:tc:SAML:2.0:metadata saml-schema-metadata-2.0.xsd urn:mace:shibboleth:metadata:1.0 shibboleth-metadata-1.0.xsd http://www.w3.org/2000/09/xmldsig# xmldsig-core-schema.xsd">
   <ds:Signature>
     <ds:SignedInfo>
       <ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
@@ -10,15 +10,15 @@
         <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
         </ds:Transforms>
       <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-      <ds:DigestValue>Pkwo3o84T6JHwxAXjiDdSepVtULq9IgRPc64/UJEZTc=</ds:DigestValue>
+      <ds:DigestValue>Wsjjc8lQR0JbJiusOVxrIWTuFQlvQS9ZjFifBPWCdNY=</ds:DigestValue>
       </ds:Reference>
     </ds:SignedInfo>
   <ds:SignatureValue>
-1KGQ3XAjcw2kbQsBqGdvPf7wXVOcpsVWiqblhRNZIANC2VkeDti36DSuGxLfeUIUfSZp1u9iQTsf
-9yaq/5g93y+FKKZb+pnyYwIgKe7iS/0XvoXfQ8bAzVlyoXm0VsPJiLZo4eZOK73xnPmvVL7CqH41
-CwNbLAew9vxwCeD9zaW2XULgrjUGEvyY3XGGaLAG1k7FjY4gkB4IRgYPx5SuZDBOLnAfDevlXRmv
-OULVFLTv5SISn2I1LnKswnkqGWknscH5NTBoJXoVlsEHYj3RI41EYobwLKbdAf0AEGU8CiVIj69S
-9NMnOs3HMt0zfsJLxuPgbx9572T+LxnIzueV1g==
+zdetjzYxBR8DtiIHV0ZzRIKIN+Qo7L6Qx40olrs1upCTtEx9srUcciDsMzMSTX4BY8FWbg0yTHS0
+uKk4pHv0WX22Kimr2wSOb4ogl5aPwt917Bai1ZtNXsVnp62B2sWk9S0CQOOWz2Z6B6JJutUGoi8S
+LQ8jQ15LemXQiHfkWWoIOdd3HZW0Ixz6m4x6QUsmstR5wPT4FeHIwnFrr6GbeSdYmpycAWyHaRf+
+cqnj+IQaOOmqEAI+PeGYn067jvs2LRSbHCvCPX7DYy/KWIsBfLi7Uq8pv6ChVXeraPyl4euqw6rj
+cB5bX5rnodzymsUNtjnmbY++ZzAKH4c/s4OM9w==
 </ds:SignatureValue>
   <ds:KeyInfo>
       <ds:KeyValue>
