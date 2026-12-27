@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<md:EntitiesDescriptor xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:eduidmd="http://eduid.cz/schema/metadata/1.0" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:mdattr="urn:oasis:names:tc:SAML:metadata:attribute" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" xmlns:remd="http://refeds.org/metadata" xmlns:req-attr="urn:oasis:names:tc:SAML:protocol:ext:req-attr" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="eduid_idp" Name="https://eduid.cz/metadata" validUntil="2027-01-21T23:53:01Z" xsi:schemaLocation="urn:oasis:names:tc:SAML:2.0:metadata saml-schema-metadata-2.0.xsd urn:mace:shibboleth:metadata:1.0 shibboleth-metadata-1.0.xsd http://www.w3.org/2000/09/xmldsig# xmldsig-core-schema.xsd">
+<md:EntitiesDescriptor xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:eduidmd="http://eduid.cz/schema/metadata/1.0" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:mdattr="urn:oasis:names:tc:SAML:metadata:attribute" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" xmlns:remd="http://refeds.org/metadata" xmlns:req-attr="urn:oasis:names:tc:SAML:protocol:ext:req-attr" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="eduid_idp" Name="https://eduid.cz/metadata" validUntil="2027-01-22T23:53:01Z" xsi:schemaLocation="urn:oasis:names:tc:SAML:2.0:metadata saml-schema-metadata-2.0.xsd urn:mace:shibboleth:metadata:1.0 shibboleth-metadata-1.0.xsd http://www.w3.org/2000/09/xmldsig# xmldsig-core-schema.xsd">
   <ds:Signature>
     <ds:SignedInfo>
       <ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
@@ -10,15 +10,15 @@
         <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
         </ds:Transforms>
       <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-      <ds:DigestValue>GjMkhwIKeniyJ9v3Qdf9s/Yi2nK/WydTwbNkmCeK80E=</ds:DigestValue>
+      <ds:DigestValue>ZnCypY98hZTqK18udu9wLA4eEDE5pLrgQ307EyP0Qj8=</ds:DigestValue>
       </ds:Reference>
     </ds:SignedInfo>
   <ds:SignatureValue>
-Zl9lrH5fmlRrpXjUFJnqDxONuZ1FFfL6m2V4glXQ9fLy/GV3bQJuV/btQf56Kr6gakwGqCBHCyXD
-U6qjvvaFn2Lh66vp/hERvsGz8J8VJs0wX/L9U+/DXLXr3J432YK8Dq8h/LDfYcUjSCD+q/CLe40M
-P55XoTl5JRQNcIhWubRUxLvj5guFouymSsidIbnIuNUGDAY/qxmQn7qxMFfidh0QnU0+Yf/ysaRN
-c6veBLqGndBc1G2HD/BFFwCLf7aZ2Gmpqdc6dv2pQLmhDCeLAQECp3a+unga+yGzM4uRlKRYTW0t
-0tVl9PUVYt3vSZy03jCD+dUEhjqxF5gLgycFlA==
+ffNxL32EltKb7NfNI8SwCOeTSDaQu7K8eMYLEPfS3wzafKiOjSw30IDrN+RsdxlPhmIT4lr376hR
++UWoOBR6RVGXqKWGnmFUYsXvlXYPWJqoTo6GPbadUdbIlTRCcOD1DMb7dZKvXXM23HnMz53krx1S
+IrgLWEFapU3oewRATv7KcvyIyca6wIwMiNgtNR+dAu7POQXECSbDhwANPBGkuBrlw7MgRUIB+csU
+ZEwx6hCGcXi9MGjFbcH0XWZ77GHvns3oul2eEU6WmSZJ9kOB0kuxmjstpZ+wTSJdD9/teV1UwQm1
+htj7Fg0oGvv811aZF8l6n34+qVEyIKcV4JPnyw==
 </ds:SignatureValue>
   <ds:KeyInfo>
       <ds:KeyValue>
@@ -2930,10 +2930,9 @@ IMkPzQ==</ds:X509Certificate>
         <mdui:DisplayName xml:lang="cs">Slezská univerzita v Opavě</mdui:DisplayName>
         <mdui:Description xml:lang="en">Identity Provider for employees and students of the Silesian University in Opava</mdui:Description>
         <mdui:Description xml:lang="cs">Identity Provider pro zaměstnance a studenty Slezské univerzity v Opavě</mdui:Description>
-        <mdui:InformationURL xml:lang="en">http://www.slu.cz/slu/en</mdui:InformationURL>
-        <mdui:InformationURL xml:lang="cs">http://www.slu.cz/slu/cz/</mdui:InformationURL>
-        <mdui:Logo height="200" width="200">https://uit.opf.slu.cz/_media/slu-znacka-hlavni-200.png</mdui:Logo>
-        <mdui:Logo height="400" width="400">https://uit.opf.slu.cz/_media/slu-znacka-hlavni-400.png</mdui:Logo>
+        <mdui:InformationURL xml:lang="en">https://www.slu.cz/slu/en</mdui:InformationURL>
+        <mdui:InformationURL xml:lang="cs">https://www.slu.cz/slu/cz/</mdui:InformationURL>
+        <mdui:Logo height="200" width="200">https://idp-cro.slu.cz/idp/images/logo-su.png</mdui:Logo>
         </mdui:UIInfo>
       </md:Extensions>
     <md:KeyDescriptor use="signing">
